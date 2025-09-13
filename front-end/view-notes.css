@@ -1,0 +1,28 @@
+.view-notes-header{
+    font-size: 40px;
+    background-color: green;
+    font-weight: 700;
+    
+    
+    
+}
+
+.view-notes-block-list{
+    display: grid;
+    grid-template-columns: 1fr  1fr  1fr;
+}
+
+
+.view-notes-block{
+    width: 300px;
+box-shadow: 0 0 10px 0px #000;
+border-radius: 10px;
+margin: 10px auto;
+list-style-type: none;
+padding: 20px;
+}
+
+.view-notes-author{
+ color: burlywood;
+ margin: 20px;
+}
